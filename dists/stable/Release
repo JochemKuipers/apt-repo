@@ -1,27 +1,27 @@
 Origin: Jochem Kuipers
 Label: Jochem APT
 Codename: stable
-Date: Fri, 04 Dec 2026 06:05:03 UTC
+Date: Sat, 05 Dec 2026 14:29:48 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Personal APT repository
 MD5Sum:
- f5cccd44a195ea1c56b1cd5b37abc140 23925 main/binary-amd64/Packages
- 6cb83149860ca9b9c8caf5b2924755a4 7204 main/binary-amd64/Packages.gz
+ 8f1d4f74d5c75a893537b2e23c18a803 23925 main/binary-amd64/Packages
+ d654a658c841083344880742e6a52d9f 7202 main/binary-amd64/Packages.gz
  e89f8dee08f193fa1d1c63b4573d33b2 114 main/binary-amd64/Release
  4c62620463b55b6ad8b64bf0404385ce 4743 main/binary-arm64/Packages
  6116db16e95de2f46b684f27d1bcc70a 1992 main/binary-arm64/Packages.gz
  6969440097f582c18619959fdd777d5c 114 main/binary-arm64/Release
 SHA1:
- ed898fb3aa8eece36c65491008e03df120392be7 23925 main/binary-amd64/Packages
- 8604faa3b73c48b2602d796818d54eac4732b365 7204 main/binary-amd64/Packages.gz
+ b7c739d1d00321eb262f2a5d00e254471b6d8539 23925 main/binary-amd64/Packages
+ fa41c9aefe3a63f577c29b05b8f47f1bdd2d8f1b 7202 main/binary-amd64/Packages.gz
  9c094b045f41fd8c56ac50cd90e3ab29b39a1a63 114 main/binary-amd64/Release
  2a075c7dd81ec9cfff8dc4023db5ade0e80a2534 4743 main/binary-arm64/Packages
  984288122439415a38f0e18dcfe97731cac9be35 1992 main/binary-arm64/Packages.gz
  e7bd2711cec206e220e8ac962c6529ebcae37626 114 main/binary-arm64/Release
 SHA256:
- 841806d039745bd20b18b8ff58634dc30995f30864d7714dd39577cef6a87dfc 23925 main/binary-amd64/Packages
- 26e88154d53902ca1cc5436820227cdb92418288540e8f453300867f1471262e 7204 main/binary-amd64/Packages.gz
+ 9725efa78abe975db3b2f49276114344a8fa1799839806287ec854b179bac7ef 23925 main/binary-amd64/Packages
+ 069ea6495a338674bfd7112b81db5914ed5871d06985bd32a6482dc5653e0e1a 7202 main/binary-amd64/Packages.gz
  297474f10c6bb1b66bafb6e046044425b74c29a40d9d4ebf9a166347d3a6d9e5 114 main/binary-amd64/Release
  44e9f87ab54ee8c3dc615333b082a0f9889eeda581ae401bbc807e26ad0a6989 4743 main/binary-arm64/Packages
  1731018560a80d46e890d93f69d8ed50dbff5eaa73b5ded3177f23076208a7a4 1992 main/binary-arm64/Packages.gz

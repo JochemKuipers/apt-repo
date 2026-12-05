@@ -24,19 +24,19 @@ Description: system tray monitor and controller for adguard-cli
  upstream script.
 
 Package: bluemail
-Version: 1.143.69-1
+Version: 1.143.70-1
 Architecture: amd64
 Maintainer: Jochem Kuipers <jochem@kuipers.cc>
 Installed-Size: 236
-Depends: libnotify4, libayatana-appindicator3-1 | libappindicator3-1, libxtst6, libnss3, libxss1, libgtk-3-0 | libgtk-3-0t64, libgbm1, libasound2t64 | libasound2, libdrm2, libxcomposite1, libxdamage1, libxrandr2, libxfixes3, libxcb1, libx11-6, libxext6, libxkbcommon0, libpango-1.0-0, libcairo2, libdbus-1-3, libcups2 | libcups2t64, bluemail-data (= 1.143.69-1), bluemail-data2 (= 1.143.69-1), bluemail-data3 (= 1.143.69-1), bluemail-data4 (= 1.143.69-1), bluemail-data5 (= 1.143.69-1)
+Depends: libnotify4, libayatana-appindicator3-1 | libappindicator3-1, libxtst6, libnss3, libxss1, libgtk-3-0 | libgtk-3-0t64, libgbm1, libasound2t64 | libasound2, libdrm2, libxcomposite1, libxdamage1, libxrandr2, libxfixes3, libxcb1, libx11-6, libxext6, libxkbcommon0, libpango-1.0-0, libcairo2, libdbus-1-3, libcups2 | libcups2t64, bluemail-data (= 1.143.70-1), bluemail-data2 (= 1.143.70-1), bluemail-data3 (= 1.143.70-1), bluemail-data4 (= 1.143.70-1), bluemail-data5 (= 1.143.70-1)
 Homepage: https://www.bluemail.me
 Priority: optional
 Section: misc
-Filename: pool/main/b/bluemail/bluemail_1.143.69-1_amd64.deb
-Size: 81080
-SHA256: 6c2d6d7bb812713c3907a16e2c9f88b303e181795d38f46fd5350262cf0503be
-SHA1: bc30feb593174467e57aee4e66e859eed0d3c1ae
-MD5sum: 91e7ea08b0b72a65c2f128331be46474
+Filename: pool/main/b/bluemail/bluemail_1.143.70-1_amd64.deb
+Size: 81052
+SHA256: 9b931e1b4d3bd3884addc53b9fb5fbde20e1eccac8349907e801dea19ab7b068
+SHA1: a01e1f6c9debf7d2e14dcc5f99d04936fba5a5af
+MD5sum: aad3c2bddd1a5ec33ff27ac9bbb2784f
 Description: BlueMail email and calendar client (unofficial)
  Unofficial Debian packaging of BlueMail, repacked from the official
  Snap into /opt/bluemail (same approach as the Arch AUR package).
@@ -47,18 +47,18 @@ Description: BlueMail email and calendar client (unofficial)
  Upstream: https://snapcraft.io/bluemail
 
 Package: bluemail-data
-Version: 1.143.69-1
+Version: 1.143.70-1
 Architecture: amd64
 Maintainer: Jochem Kuipers <jochem@kuipers.cc>
 Installed-Size: 215820
 Homepage: https://www.bluemail.me
 Priority: optional
 Section: misc
-Filename: pool/main/b/bluemail-data/bluemail-data_1.143.69-1_amd64.deb
-Size: 66323812
-SHA256: 8df1fcb32f22e358cf9542b461ca9cc48c2d6a9c5ad9132e421de1ab8f79ce7e
-SHA1: 7b416faefc7cf4aab385ceb25f64a268b94fd4bb
-MD5sum: 83d265c378cd702cd7e71f59567b6d6d
+Filename: pool/main/b/bluemail-data/bluemail-data_1.143.70-1_amd64.deb
+Size: 66340132
+SHA256: b91bfbc13849d8d04cae917976546a4e22a653f76a5b1b4dbe1782478384859e
+SHA1: a95453841aff684eead1e47a84c246f6ade95ac6
+MD5sum: e9d3d6029e744727061e1eb777dc0f3b
 Description: BlueMail data (bluemail-data, unofficial)
  BlueMail application payload for the unofficial bluemail package.
  .
@@ -66,18 +66,18 @@ Description: BlueMail data (bluemail-data, unofficial)
  apt-repo Pages pool. Install with: apt install bluemail
 
 Package: bluemail-data2
-Version: 1.143.69-1
+Version: 1.143.70-1
 Architecture: amd64
 Maintainer: Jochem Kuipers <jochem@kuipers.cc>
-Installed-Size: 119440
+Installed-Size: 122072
 Homepage: https://www.bluemail.me
 Priority: optional
 Section: misc
-Filename: pool/main/b/bluemail-data2/bluemail-data2_1.143.69-1_amd64.deb
-Size: 55763940
-SHA256: e61639d660aed02f87055217ad1dc7a407830b11ba1e66d7cb671feea87519ef
-SHA1: 21f04555a753ca43366f244cedb2a0ca6c19d548
-MD5sum: ddee2b94b507ed5852e91ba33084c7b9
+Filename: pool/main/b/bluemail-data2/bluemail-data2_1.143.70-1_amd64.deb
+Size: 57598196
+SHA256: 0fe01a274caedfb6cb3553cad1ee3f2430ed4fd44b50675efed837bb24e4449e
+SHA1: 6addd0a1d9da4340deded215dabda7df2320fbca
+MD5sum: be831a36438c1d13e3c75f4081c071b2
 Description: BlueMail data (bluemail-data2, unofficial)
  BlueMail application payload for the unofficial bluemail package.
  .
@@ -85,18 +85,18 @@ Description: BlueMail data (bluemail-data2, unofficial)
  apt-repo Pages pool. Install with: apt install bluemail
 
 Package: bluemail-data3
-Version: 1.143.69-1
+Version: 1.143.70-1
 Architecture: amd64
 Maintainer: Jochem Kuipers <jochem@kuipers.cc>
 Installed-Size: 77584
 Homepage: https://www.bluemail.me
 Priority: optional
 Section: misc
-Filename: pool/main/b/bluemail-data3/bluemail-data3_1.143.69-1_amd64.deb
-Size: 10652968
-SHA256: e31973bd4b743048c48f725248ffc90b3ff8a3ab0b9504a7d27b325ddd6ba9d2
-SHA1: 4ee580cbc05df8cbc3c5219e4ed640222aae2925
-MD5sum: 069db9c8840649c91a268fd22cfd028d
+Filename: pool/main/b/bluemail-data3/bluemail-data3_1.143.70-1_amd64.deb
+Size: 10650928
+SHA256: 2d8e70f9b24fe75d9b77ac35a1fa59d0ee14e79ba0e96eeccb5502e0245e1179
+SHA1: d1b1de03292d77a1f18892e7fb3bbdeffb3cdc67
+MD5sum: d7c771f1e5dd350a694a83565c068376
 Description: BlueMail data (bluemail-data3, unofficial)
  BlueMail application payload for the unofficial bluemail package.
  .
@@ -104,18 +104,18 @@ Description: BlueMail data (bluemail-data3, unofficial)
  apt-repo Pages pool. Install with: apt install bluemail
 
 Package: bluemail-data4
-Version: 1.143.69-1
+Version: 1.143.70-1
 Architecture: amd64
 Maintainer: Jochem Kuipers <jochem@kuipers.cc>
 Installed-Size: 98248
 Homepage: https://www.bluemail.me
 Priority: optional
 Section: misc
-Filename: pool/main/b/bluemail-data4/bluemail-data4_1.143.69-1_amd64.deb
-Size: 32929440
-SHA256: 7717bd4f10390863da7dcdb52f13911f5b79ea70171be712a88d48ec2f0b8a7b
-SHA1: e599c37dc5699856356f66cc936aed79629986de
-MD5sum: be72b119cf45e09451060759cbe813f3
+Filename: pool/main/b/bluemail-data4/bluemail-data4_1.143.70-1_amd64.deb
+Size: 32911084
+SHA256: b9f96e4d0bfcffce154418b26d0865d406c57bddee5c8d528150d53167f49009
+SHA1: d1ea8fd9bf59ba087c441a5577679125be2f5fd1
+MD5sum: 93aaea25962c6499fffa50ddac65ad66
 Description: BlueMail data (bluemail-data4, unofficial)
  BlueMail application payload for the unofficial bluemail package.
  .
@@ -123,18 +123,18 @@ Description: BlueMail data (bluemail-data4, unofficial)
  apt-repo Pages pool. Install with: apt install bluemail
 
 Package: bluemail-data5
-Version: 1.143.69-1
+Version: 1.143.70-1
 Architecture: amd64
 Maintainer: Jochem Kuipers <jochem@kuipers.cc>
 Installed-Size: 35812
 Homepage: https://www.bluemail.me
 Priority: optional
 Section: misc
-Filename: pool/main/b/bluemail-data5/bluemail-data5_1.143.69-1_amd64.deb
-Size: 25073040
-SHA256: 108fcf3357f05089e200240bc61840ce14286716b15dbf1829a53ad9302b7892
-SHA1: f85f084947df67603076b3a15aca9c6fb248052d
-MD5sum: 4e3d752104ae9ab17c82ab2367af58ff
+Filename: pool/main/b/bluemail-data5/bluemail-data5_1.143.70-1_amd64.deb
+Size: 25069416
+SHA256: 87d7804fbce82007f5036bef7d3557d6818fb0a01a044fed34c2a5bf88237026
+SHA1: 278a7fce318f8621f0c4b5dcc12fef16d8e9f3df
+MD5sum: 0ae5be50415f4afb061b16560b419892
 Description: BlueMail data (bluemail-data5, unofficial)
  BlueMail application payload for the unofficial bluemail package.
  .
@@ -451,7 +451,7 @@ Description: Lossless Scaling frame generation for Vulkan (unofficial)
  Upstream: https://lsfg-vk.dev/
 
 Package: peazip-gtk2
-Version: 11.4.0
+Version: 11.5.0
 Architecture: amd64
 Maintainer: Giorgio Tani <giorgio.tani.software@gmail.com>
 Homepage: https://peazip.github.io
@@ -460,18 +460,18 @@ Conflicts: peazip, peazip-qt6
 Replaces: peazip
 Priority: optional
 Section: misc
-Filename: pool/main/p/peazip-gtk2/peazip-gtk2_11.4.0_amd64.deb
-Size: 14371478
-SHA256: 7e624877c81b19dc88a71eabdcf29a1da0f20907fe3f8edf5b17a644a4f4478b
-SHA1: f977ae5b7d9ccea3b1e1070e0147a20cc688d9fc
-MD5sum: c1627e3561c2b9cb5548408f87a8c001
+Filename: pool/main/p/peazip-gtk2/peazip-gtk2_11.5.0_amd64.deb
+Size: 14653004
+SHA256: c596a57e7be68f20c9a01c4442ca7a682f3e72172a50233d92cb57e7fa9dd478
+SHA1: cc55b6c1875b9211611ca0c57b54b767ba461727
+MD5sum: a4e92a5a5f7df17382d4a431b599513e
 Description: PeaZip free file archiver utility, GTK2 build (GTK2)
  PeaZip is an Open Source (LGPLv3) cross-platform archive manager utility, 
  supporting over 200 archiving and compression formats as 7Z, BZip2, Brotli, 
  GZip, PEA, RAR, ZIP, ZPAQ, Zstandard, and many more.
 
 Package: peazip-qt6
-Version: 11.4.0
+Version: 11.5.0
 Architecture: amd64
 Maintainer: Giorgio Tani <giorgio.tani.software@gmail.com>
 Homepage: https://peazip.github.io
@@ -480,11 +480,11 @@ Conflicts: peazip, peazip-gtk2
 Replaces: peazip
 Priority: optional
 Section: misc
-Filename: pool/main/p/peazip-qt6/peazip-qt6_11.4.0_amd64.deb
-Size: 14859522
-SHA256: d7c235a8f6997b0cef947b9db5674e4a1c85a68547be95aca445ef05137e5ae3
-SHA1: 2f8b93e3546cff5f4242eb1191f4f6249b7e3be6
-MD5sum: 0ff381efe15c611824a5ca1158851c6e
+Filename: pool/main/p/peazip-qt6/peazip-qt6_11.5.0_amd64.deb
+Size: 15120966
+SHA256: 1ef024a71a81e2c71dab0a0e7324e9f527af6129c56dcf31c05eec5246927402
+SHA1: 693786a79c1606ac0494bd06f4d1629e7307c1b9
+MD5sum: a5179e7cfdd435146fa16b6c91e4e3cf
 Description: PeaZip free file archiver utility, Qt6 build (Qt6)
  PeaZip is an Open Source (LGPLv3) cross-platform archive manager utility, 
  supporting over 200 archiving and compression formats as 7Z, BZip2, Brotli, 
