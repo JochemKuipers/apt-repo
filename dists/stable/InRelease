@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: Jochem Kuipers
 Label: Jochem APT
 Codename: stable
-Date: Sat, 05 Dec 2026 14:29:48 UTC
+Date: Sun, 06 Dec 2026 14:30:59 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Personal APT repository
@@ -31,8 +31,8 @@ SHA256:
  7a8a4032106532f9f676500fdde6bff92c077a3c2a0356fbd9b4abf2a08e3a6c 114 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRT0axRz+Y7Qa4GFfkz0dGn9iExSwUCaxQf3QAKCRAz0dGn9iEx
-S1KtAPsE0KcZ5sx6tkdVPqqNLUwdA1ZL2cqhpCTJ7JVegeyP7gD+LLmbIXJ2viBA
-nzhKXQFAGv9DpJxYVYX47LYWOf+BaAY=
-=cXAC
+iHUEARYKAB0WIQRT0axRz+Y7Qa4GFfkz0dGn9iExSwUCaxVxowAKCRAz0dGn9iEx
+Sx4dAQDcGppQ0wcGXp/VDxz8rvIX9+g0Z0L6EMP1NWUeG4E+NAD+JpR1e0ROEWOG
+0IwHLh7tdlU7eR1xT89NDnXyf5Pjfws=
+=Qju2
 -----END PGP SIGNATURE-----
