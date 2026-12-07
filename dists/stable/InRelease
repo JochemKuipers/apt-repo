@@ -4,35 +4,35 @@ Hash: SHA512
 Origin: Jochem Kuipers
 Label: Jochem APT
 Codename: stable
-Date: Sun, 06 Dec 2026 14:30:59 UTC
+Date: Mon, 07 Dec 2026 17:12:32 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Personal APT repository
 MD5Sum:
- 8f1d4f74d5c75a893537b2e23c18a803 23925 main/binary-amd64/Packages
- d654a658c841083344880742e6a52d9f 7202 main/binary-amd64/Packages.gz
+ c433188e919db810c23889184bb66c57 23925 main/binary-amd64/Packages
+ c3f07515fcba51080a424536fec5bb5a 7209 main/binary-amd64/Packages.gz
  e89f8dee08f193fa1d1c63b4573d33b2 114 main/binary-amd64/Release
- 4c62620463b55b6ad8b64bf0404385ce 4743 main/binary-arm64/Packages
- 6116db16e95de2f46b684f27d1bcc70a 1992 main/binary-arm64/Packages.gz
+ aa1fdf19aad9fa673f62a18aaca6cfa3 4743 main/binary-arm64/Packages
+ c2b201c4ba84f4400957e030f9b1ab26 1999 main/binary-arm64/Packages.gz
  6969440097f582c18619959fdd777d5c 114 main/binary-arm64/Release
 SHA1:
- b7c739d1d00321eb262f2a5d00e254471b6d8539 23925 main/binary-amd64/Packages
- fa41c9aefe3a63f577c29b05b8f47f1bdd2d8f1b 7202 main/binary-amd64/Packages.gz
+ 7dd8130d87ef040ed563fdd6eb8e9161f668649d 23925 main/binary-amd64/Packages
+ e547bd466da801a90da0ab69d8aad3cc7ffdec96 7209 main/binary-amd64/Packages.gz
  9c094b045f41fd8c56ac50cd90e3ab29b39a1a63 114 main/binary-amd64/Release
- 2a075c7dd81ec9cfff8dc4023db5ade0e80a2534 4743 main/binary-arm64/Packages
- 984288122439415a38f0e18dcfe97731cac9be35 1992 main/binary-arm64/Packages.gz
+ 89fe527b4ab853115bdae5eba63a08436c82c05a 4743 main/binary-arm64/Packages
+ b2d2db3eda58406d66fd2a17df44d133fdd20200 1999 main/binary-arm64/Packages.gz
  e7bd2711cec206e220e8ac962c6529ebcae37626 114 main/binary-arm64/Release
 SHA256:
- 9725efa78abe975db3b2f49276114344a8fa1799839806287ec854b179bac7ef 23925 main/binary-amd64/Packages
- 069ea6495a338674bfd7112b81db5914ed5871d06985bd32a6482dc5653e0e1a 7202 main/binary-amd64/Packages.gz
+ 696e2f876ce297e39dc50624dfb4d39ca61f2a2ff4c18441c4c707140a0bec32 23925 main/binary-amd64/Packages
+ ef81fea6be9f95cddc78bfdb8e8782d5035bc1f11c435bdec179699a6452cac5 7209 main/binary-amd64/Packages.gz
  297474f10c6bb1b66bafb6e046044425b74c29a40d9d4ebf9a166347d3a6d9e5 114 main/binary-amd64/Release
- 44e9f87ab54ee8c3dc615333b082a0f9889eeda581ae401bbc807e26ad0a6989 4743 main/binary-arm64/Packages
- 1731018560a80d46e890d93f69d8ed50dbff5eaa73b5ded3177f23076208a7a4 1992 main/binary-arm64/Packages.gz
+ 683c79d1eea74066c3b859fb7fe3fb3a8770282a40b1fc434d0ff85b562250a6 4743 main/binary-arm64/Packages
+ 5b6bc76dee0a3ce755eb9d65e51a0ead2a93d04e325c0ad376393fbeb6f4f3eb 1999 main/binary-arm64/Packages.gz
  7a8a4032106532f9f676500fdde6bff92c077a3c2a0356fbd9b4abf2a08e3a6c 114 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRT0axRz+Y7Qa4GFfkz0dGn9iExSwUCaxVxowAKCRAz0dGn9iEx
-Sx4dAQDcGppQ0wcGXp/VDxz8rvIX9+g0Z0L6EMP1NWUeG4E+NAD+JpR1e0ROEWOG
-0IwHLh7tdlU7eR1xT89NDnXyf5Pjfws=
-=Qju2
+iHUEARYKAB0WIQRT0axRz+Y7Qa4GFfkz0dGn9iExSwUCaxbpAAAKCRAz0dGn9iEx
+SxvYAP9xOnuVdSD4iBg6KqmMx1yr8q9xJwzOuDNdQiBeio0RrQD+PKjziO0dZMYT
+BKd2aLrmXzaTp4M0B38sMbvfkzj1xAk=
+=oyBw
 -----END PGP SIGNATURE-----
